@@ -1,0 +1,1 @@
+本组件来源于https://github.com/tigerguixh/QuickNews
